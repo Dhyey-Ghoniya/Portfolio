@@ -49,7 +49,7 @@ export const heroStats = [
   { value: 7.61, suffix: '', label: 'CGPA / 10', decimals: 2 },
   { value: 2, suffix: '', label: 'Featured projects', decimals: 0 },
   { value: 1, suffix: '', label: 'Internship', decimals: 0 },
-  { value: 3, suffix: '', label: 'Certificates', decimals: 0 },
+  { value: 25, suffix: '', label: 'Certificates', decimals: 0 },
 ];
 
 export const projectFilters = ['All', 'AI / ML', 'Full Stack'] as const;
