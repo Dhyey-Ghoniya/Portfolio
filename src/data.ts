@@ -33,6 +33,7 @@ export const profile = {
   location: 'Gujarat, India',
   timezone: 'IST · UTC+5:30',
   email: 'dhyeyghoniya28@gmail.com',
+  resume: '/Dhyey_Resume.pdf',
   availability: 'Open to SDE internships · 2028',
   tagline: 'I build software that thinks, moves and matters.',
   bio: "I'm a third-year B.Tech Computer Science student at CSPIT, CHARUSAT University. I build full-stack web and AI-powered applications from real-world requirements, and I care about clean interfaces, solid fundamentals and software that people actually use.",
