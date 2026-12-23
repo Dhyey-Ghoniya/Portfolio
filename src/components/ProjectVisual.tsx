@@ -1,9 +1,21 @@
 import type { Project } from '../data';
 
+const competencies = [
+  { label: 'Technical', value: 78 },
+  { label: 'Communication', value: 65 },
+  { label: 'Structure', value: 84 },
+];
+
+const tripDays = [
+  { tag: 'D1', plan: 'Palolem beach → sunset point', meta: '2 stops · 14 km' },
+  { tag: 'D2', plan: 'Fort Aguada → river cruise', meta: '3 stops · 22 km' },
+  { tag: 'D3', plan: 'Fontainhas walk → local market', meta: '2 stops · 9 km' },
+];
+
 export default function ProjectVisual({ project }: { project: Project }) {
-  if (project.visual === 'notes') {
+  if (project.visual === 'interview') {
     return (
-      <div className="pv pv-notes" aria-hidden="true">
+      <div className="pv pv-interview" aria-hidden="true">
         <div className="pv-browser">
           <div className="pv-browser-bar">
             <span className="window-dots">
@@ -11,65 +23,62 @@ export default function ProjectVisual({ project }: { project: Project }) {
               <span />
               <span />
             </span>
-            <span className="pv-url">smart-todo.app/review</span>
+            <span className="pv-url">ace-the-interview-ai.vercel.app/dashboard</span>
           </div>
-          <div className="pv-notes-body">
+          <div className="pv-dash-body">
             <aside className="pv-side">
-              <span className="pv-mark">T</span>
+              <span className="pv-mark pv-mark--violet">AI</span>
               <span className="pv-side-item pv-side-item--active">▦</span>
+              <span className="pv-side-item">◉</span>
               <span className="pv-side-item">▤</span>
-              <span className="pv-side-item">✦</span>
             </aside>
-            <div className="pv-notes-main">
-              <div className="pv-notes-head">
+            <div className="pv-dash-main">
+              <div className="pv-dash-head">
                 <div>
-                  <span className="pv-kicker">Invoice.png · OCR done</span>
-                  <strong>Preview – Edit – Approve</strong>
+                  <span className="pv-kicker">Interview readiness</span>
+                  <strong>Mock interview · Full-stack</strong>
                 </div>
-                <span className="pv-pill pv-pill--lime">4 tasks</span>
+                <span className="pv-pill pv-pill--violet">72% ready</span>
               </div>
-              <div className="pv-summary-card">
-                <div className="pv-summary-top">
-                  <span className="pv-ai-tag">✦ Local LLM · Ollama</span>
-                  <span className="pv-mini">ready to review</span>
+              <div className="pv-stat-row">
+                <div className="pv-stat">
+                  <span>Technical</span>
+                  <strong>78%</strong>
+                  <em>↑ 6%</em>
                 </div>
-                <p>
-                  Vendor invoice detected. Due date and total found. Three follow-up actions
-                  extracted from the document text.
-                </p>
-                <div className="pv-lines">
-                  <i />
-                  <i />
-                  <i />
+                <div className="pv-stat">
+                  <span>Clarity</span>
+                  <strong>8.1</strong>
+                  <em>voice score</em>
+                </div>
+                <div className="pv-stat pv-stat--accent">
+                  <span>Resume match</span>
+                  <strong>86%</strong>
+                  <em>ATS ready</em>
                 </div>
               </div>
-              <div className="pv-card-row">
-                <div className="pv-flash-card">
-                  <span>✓</span>
-                  <p>Pay invoice by Friday</p>
-                </div>
-                <div className="pv-flash-card pv-flash-card--accent">
-                  <span>✎</span>
-                  <p>Follow up with vendor</p>
-                </div>
+              <div className="pv-score-list">
+                {competencies.map((item) => (
+                  <div className="pv-score-row" key={item.label}>
+                    <span>{item.label}</span>
+                    <i>
+                      <b style={{ width: `${item.value}%` }} />
+                    </i>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
         </div>
-        <div className="pv-float-badge">✦ PDF · CSV · Images supported</div>
+        <div className="pv-float-badge pv-float-badge--violet">
+          ✦ Voice analysis · Resume intelligence
+        </div>
       </div>
     );
   }
 
-  const appointments = [
-    { initials: 'RS', name: 'Riya S. · Hair spa', status: 'Confirmed' },
-    { initials: 'KP', name: 'Karan P. · Beard trim', status: 'In chair' },
-    { initials: 'MJ', name: 'Meera J. · Facial', status: 'Confirmed' },
-    { initials: 'AD', name: 'Amit D. · Haircut', status: 'Pending' },
-  ];
-
   return (
-    <div className="pv pv-salon" aria-hidden="true">
+    <div className="pv pv-travel" aria-hidden="true">
       <div className="pv-browser">
         <div className="pv-browser-bar">
           <span className="window-dots">
@@ -77,53 +86,53 @@ export default function ProjectVisual({ project }: { project: Project }) {
             <span />
             <span />
           </span>
-          <span className="pv-url">trimtech.app/owner</span>
+          <span className="pv-url">trippilot-ai.app/trips/goa</span>
         </div>
         <div className="pv-dash-body">
           <aside className="pv-side">
-            <span className="pv-mark pv-mark--sky">TT</span>
-            <span className="pv-side-item pv-side-item--active">▦</span>
-            <span className="pv-side-item">⌁</span>
-            <span className="pv-side-item">◎</span>
+            <span className="pv-mark pv-mark--amber">TP</span>
+            <span className="pv-side-item pv-side-item--active">✦</span>
+            <span className="pv-side-item">⌖</span>
+            <span className="pv-side-item">☼</span>
           </aside>
           <div className="pv-dash-main">
             <div className="pv-dash-head">
               <div>
-                <span className="pv-kicker">Owner dashboard</span>
-                <strong>Today at the salon</strong>
+                <span className="pv-kicker">Trip workspace · 4 days</span>
+                <strong>Goa with friends</strong>
               </div>
-              <span className="pv-pill pv-pill--sky">24 bookings</span>
+              <span className="pv-pill pv-pill--amber">₹24.8k est.</span>
             </div>
             <div className="pv-stat-row">
               <div className="pv-stat">
-                <span>Revenue</span>
-                <strong>₹18.4k</strong>
-                <em>↑ 9%</em>
+                <span>Days</span>
+                <strong>4</strong>
+                <em>planned</em>
               </div>
               <div className="pv-stat">
-                <span>In chair</span>
-                <strong>3</strong>
-                <em>live now</em>
+                <span>Route</span>
+                <strong>132 km</strong>
+                <em>7 modes</em>
               </div>
               <div className="pv-stat pv-stat--accent">
-                <span>Open slots</span>
-                <strong>6</strong>
-                <em>today</em>
+                <span>Weather</span>
+                <strong>31°C</strong>
+                <em>clear sky</em>
               </div>
             </div>
             <div className="pv-student-list">
-              {appointments.map((appointment) => (
-                <div className="pv-student" key={appointment.initials}>
-                  <span className="pv-avatar">{appointment.initials}</span>
-                  <span className="pv-student-name">{appointment.name}</span>
-                  <span className="pv-mini pv-salon-status">{appointment.status}</span>
+              {tripDays.map((day) => (
+                <div className="pv-student" key={day.tag}>
+                  <span className="pv-avatar pv-avatar--amber">{day.tag}</span>
+                  <span className="pv-student-name">{day.plan}</span>
+                  <span className="pv-mini pv-travel-meta">{day.meta}</span>
                 </div>
               ))}
             </div>
           </div>
         </div>
       </div>
-      <div className="pv-float-badge pv-float-badge--mint">✓ Real-time slot sync</div>
+      <div className="pv-float-badge pv-float-badge--amber">✦ AI copilot · plan in one prompt</div>
     </div>
   );
 }
