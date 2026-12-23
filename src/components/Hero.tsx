@@ -228,8 +228,8 @@ export default function Hero() {
               <span className="pulse-core" />
             </span>
             <div>
-              <span className="float-label">Currently building</span>
-              <strong>TrimTech</strong>
+              <span className="float-label">Latest build</span>
+              <strong>TripPilot AI</strong>
             </div>
           </motion.div>
 
