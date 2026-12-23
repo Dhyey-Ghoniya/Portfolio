@@ -1,6 +1,6 @@
 export type ProjectCategory = 'AI / ML' | 'Web' | 'Full Stack';
 
-export type ProjectVisualType = 'notes' | 'salon';
+export type ProjectVisualType = 'interview' | 'travel';
 
 export interface Project {
   id: string;
@@ -57,62 +57,67 @@ export type ProjectFilter = (typeof projectFilters)[number];
 
 export const projects: Project[] = [
   {
-    id: 'smart-todo',
+    id: 'ace-interview',
     number: '01',
-    title: 'Smart To-Do List Assistant',
-    tagline: 'Turn any document or image into actionable tasks.',
+    title: 'Ace the Interview AI',
+    tagline: 'Mock interviews that sound real and show what to fix.',
     category: 'AI / ML',
-    year: '2025',
-    accent: '#d7ff3f',
-    visual: 'notes',
+    year: '2026',
+    accent: '#b69cff',
+    visual: 'interview',
     summary:
-      'An intelligent document-processing pipeline built for the TCS Hackathon. It reads unstructured documents and images and converts them into structured, actionable tasks.',
+      'An AI mock interview and career readiness platform. It runs voice-based mock interviews, scores answers, parses resumes and tracks progress on a dashboard.',
     problem:
-      'Tasks are buried across PDFs, spreadsheets, emails and photos. Reading them by hand is slow, and automated extraction is useless if users cannot trust or correct the output.',
+      'Candidates practice answers alone and get no feedback. They cannot see which skills are weak or how well their resume matches a target job.',
     approach:
-      'I combined Tesseract OCR, PDF and CSV parsers with local LLMs running on Ollama. The pipeline extracts tasks from mixed file formats and presents them in a Preview – Edit – Approve workflow, so users review and correct every AI-generated task before it is saved.',
+      'Built with a teammate as a React and Node.js monorepo. Server-side Gemini calls generate adaptive questions and score answers, with rate limits and a offline fallback. A resume builder turns profile data into ATS-friendly layouts, and a JWT-protected admin panel manages accounts with audit logs.',
     highlights: [
-      'Document pipeline with Tesseract OCR and PDF / CSV parsers',
-      'Local LLMs via Ollama turn raw text into structured tasks',
-      'Preview – Edit – Approve workflow for full review control',
-      'Multi-format file validation with high extraction accuracy',
+      'Voice-based mock interviews with adaptive questions',
+      'Readiness dashboard with competency bars and a 7-day trend',
+      'Resume builder with 4 ATS-friendly templates',
+      'Career Vault matches skills to job descriptions with clear scores',
+      'Admin panel with role-based access, rate limits and audit logs',
     ],
-    stack: ['Python', 'Tesseract OCR', 'Ollama', 'LLM', 'PDF / CSV Parsers'],
+    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Gemini API', 'JWT', 'Tailwind CSS'],
     metrics: [
-      { value: '3+', label: 'input formats' },
-      { value: 'OCR + LLM', label: 'extraction pipeline' },
-      { value: '100%', label: 'user review control' },
+      { value: '4', label: 'resume templates' },
+      { value: '7', label: 'dashboard widgets' },
+      { value: '10 / 15m', label: 'AI rate limit' },
     ],
-    links: { repo: 'https://github.com/Dhyey-Ghoniya' },
+    links: {
+      repo: 'https://github.com/TheNameIsVishvesh/ace-the-interview-ai',
+      live: 'https://ace-the-interview-ai.vercel.app',
+    },
   },
   {
-    id: 'trimtech',
+    id: 'trippilot',
     number: '02',
-    title: 'TrimTech',
-    tagline: 'Salon operations, automated end to end.',
+    title: 'TripPilot AI',
+    tagline: 'One prompt turns into a full trip plan.',
     category: 'Full Stack',
-    year: '2025',
-    accent: '#7dd3fc',
-    visual: 'salon',
+    year: '2026',
+    accent: '#ffd166',
+    visual: 'travel',
     summary:
-      'A full-stack salon automation platform with role-based dashboards for clients, employees and owners. It brings appointments, billing and inventory into one place.',
+      'An AI travel copilot built around a central Trip object. It plans trips, routes days on a map, checks the weather, tracks budgets and shares the plan with friends.',
     problem:
-      'Salons juggle bookings on calls, billing on paper and stock in spreadsheets. Owners lack a live view of the day, and double bookings are common during peak hours.',
+      'Trip planning is spread across many tabs: flights, stays, maps, weather and budgets. One small change, like a cheaper Day 3, means redoing the plan by hand.',
     approach:
-      'I built a React and Node.js platform with separate dashboards for clients, employees and owners. JWT authentication secures each role, Socket.io keeps appointment slots in sync in real time, and demand analytics help owners plan their day.',
+      'Built as a React and Node.js platform with a trip-centric data model. A chat planner works without an API key and can use Gemini or OpenAI when a key is set. OpenStreetMap and OSRM handle routing, Open-Meteo gives live forecasts, and MongoDB with JWT auth stores trips, budgets and share codes.',
     highlights: [
-      'Role-based dashboards for Client, Employee and Owner',
-      'Real-time slot management with Socket.io',
-      'Appointment scheduling, billing and inventory tracking',
-      'Demand analytics to automate daily operations and bookings',
+      'AI chat that edits the itinerary with plain commands',
+      'Day-by-day plan with drag-and-drop reordering',
+      'Map routing across 7 transport modes and live weather',
+      'Multi-currency budgets, expense splitting and group trips',
+      'Admin portal for users, provider health and moderation',
     ],
-    stack: ['React.js', 'Node.js', 'Express', 'MongoDB', 'Socket.io', 'JWT'],
+    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS', 'OpenStreetMap', 'OSRM', 'Open-Meteo'],
     metrics: [
-      { value: '3', label: 'role-based dashboards' },
-      { value: 'Real-time', label: 'slot management' },
-      { value: 'JWT', label: 'secure authentication' },
+      { value: '9', label: 'core modules' },
+      { value: '7', label: 'transport modes' },
+      { value: '7-day', label: 'weather forecast' },
     ],
-    links: { repo: 'https://github.com/Dhyey-Ghoniya' },
+    links: { repo: 'https://github.com/Dhyey-Ghoniya/TripPilot-AI' },
   },
 ];
 
