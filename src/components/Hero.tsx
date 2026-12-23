@@ -1,5 +1,5 @@
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
-import { ArrowDown, ArrowUpRight, MapPin } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Download, MapPin } from 'lucide-react';
 import { heroStats, profile } from '../data';
 import { Counter, Magnetic } from './ui';
 
@@ -85,6 +85,16 @@ export default function Hero() {
               <a href="#projects" className="btn btn-primary">
                 Explore my work
                 <ArrowDown size={17} />
+              </a>
+            </Magnetic>
+            <Magnetic>
+              <a
+                href={profile.resume}
+                download="Dhyey_Ghoniya_Resume.pdf"
+                className="btn btn-ghost"
+              >
+                Download resume
+                <Download size={17} />
               </a>
             </Magnetic>
             <Magnetic>
