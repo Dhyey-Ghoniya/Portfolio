@@ -27,30 +27,29 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 110px;
+  scrollbar-gutter: stable;
+  overflow-x: clip;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
+  width: 100%;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-display);
   font-size: 16px;
   line-height: 1.5;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: 9990;
-  pointer-events: none;
-  opacity: 0.035;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
 }
 
 ::selection {
@@ -120,14 +119,18 @@ button:focus-visible,
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.022), rgba(255, 255, 255, 0.008));
 }
 
-/* Ambient background */
+/* Ambient background: one static layer, no animated blur */
 .ambient {
   position: fixed;
   inset: 0;
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse 55% 45% at 88% 4%, rgba(215, 255, 63, 0.1), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 4% 42%, rgba(125, 211, 252, 0.07), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 92% 96%, rgba(182, 156, 255, 0.07), transparent 70%),
+    var(--bg);
 }
 
 .grid-bg {
@@ -137,50 +140,9 @@ button:focus-visible,
     linear-gradient(rgba(226, 255, 235, 0.055) 1px, transparent 1px),
     linear-gradient(90deg, rgba(226, 255, 235, 0.055) 1px, transparent 1px);
   background-size: 72px 72px;
+  background-position: center top;
   -webkit-mask-image: radial-gradient(ellipse 90% 55% at 50% 0%, #000 12%, transparent 74%);
   mask-image: radial-gradient(ellipse 90% 55% at 50% 0%, #000 12%, transparent 74%);
-}
-
-.orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(120px);
-  animation: orbDrift 20s ease-in-out infinite alternate;
-}
-
-.orb--lime {
-  top: -12%;
-  right: -6%;
-  width: 540px;
-  height: 540px;
-  background: rgba(215, 255, 63, 0.16);
-}
-
-.orb--sky {
-  top: 38%;
-  left: -10%;
-  width: 460px;
-  height: 460px;
-  background: rgba(125, 211, 252, 0.09);
-  animation-delay: -6s;
-}
-
-.orb--violet {
-  right: 6%;
-  bottom: -14%;
-  width: 500px;
-  height: 500px;
-  background: rgba(182, 156, 255, 0.1);
-  animation-delay: -11s;
-}
-
-@keyframes orbDrift {
-  0% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  100% {
-    transform: translate3d(-60px, 50px, 0) scale(1.12);
-  }
 }
 
 /* Scroll progress */
@@ -364,10 +326,8 @@ button:focus-visible,
   padding: 10px 12px 10px 18px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(7, 10, 9, 0.68);
+  background: rgba(7, 10, 9, 0.9);
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
-  -webkit-backdrop-filter: blur(20px);
-  backdrop-filter: blur(20px);
   pointer-events: auto;
 }
 
@@ -468,9 +428,7 @@ button:focus-visible,
   inset: 0;
   z-index: 1;
   overflow-y: auto;
-  background: rgba(7, 10, 9, 0.97);
-  -webkit-backdrop-filter: blur(24px);
-  backdrop-filter: blur(24px);
+  background: rgba(7, 10, 9, 0.985);
   pointer-events: auto;
 }
 
