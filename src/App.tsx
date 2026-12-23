@@ -152,9 +152,6 @@ export default function App() {
 
       <div className="ambient" aria-hidden="true">
         <div className="grid-bg" />
-        <div className="orb orb--lime" />
-        <div className="orb orb--sky" />
-        <div className="orb orb--violet" />
       </div>
 
       <AnimatePresence>{loading ? <Loader key="loader" onDone={finishLoading} /> : null}</AnimatePresence>

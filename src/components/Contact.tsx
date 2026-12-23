@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowUp, ArrowUpRight, Check, Copy, Mail } from 'lucide-react';
+import { ArrowUp, ArrowUpRight, Check, Copy, Download, Mail } from 'lucide-react';
 import { profile } from '../data';
 import { Magnetic, Reveal } from './ui';
 
@@ -59,6 +59,16 @@ export default function Contact() {
                   <a href={`mailto:${profile.email}`} className="btn btn-primary">
                     <Mail size={17} />
                     Say hello
+                  </a>
+                </Magnetic>
+                <Magnetic>
+                  <a
+                    href={profile.resume}
+                    download="Dhyey_Ghoniya_Resume.pdf"
+                    className="btn btn-ghost"
+                  >
+                    <Download size={16} />
+                    Resume
                   </a>
                 </Magnetic>
                 <Magnetic>
