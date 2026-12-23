@@ -1,5 +1,6 @@
-import { Award, Briefcase, Code2, HeartHandshake, Medal, Trophy } from 'lucide-react';
-import { Reveal, SectionHeading } from './ui';
+import { ArrowUpRight, Briefcase, FolderOpen, HeartHandshake } from 'lucide-react';
+import { profile } from '../data';
+import { Magnetic, Reveal, SectionHeading } from './ui';
 
 const experience = [
   {
@@ -31,37 +32,6 @@ const experience = [
     points: ['Active member of the National Service Scheme at CHARUSAT.'],
     tags: ['Community', 'Volunteering'],
     current: true,
-  },
-];
-
-const achievements = [
-  {
-    icon: Award,
-    title: 'Algorithm Design: Mastering Computational Problem Solving',
-    detail: 'Certificate · Coursera',
-    note: 'Coursework on designing algorithms and solving computational problems.',
-    tag: 'Certificate',
-  },
-  {
-    icon: Medal,
-    title: 'Data Analysis with Python',
-    detail: 'Certificate · Coursera',
-    note: 'Python-based data analysis and data handling.',
-    tag: 'Certificate',
-  },
-  {
-    icon: Briefcase,
-    title: 'Technology Job Simulation',
-    detail: 'Certificate · Deloitte, via Forage',
-    note: 'Practical job simulation of technology consulting work.',
-    tag: 'Certificate',
-  },
-  {
-    icon: Trophy,
-    title: 'TCS Hackathon',
-    detail: 'Built the Smart To-Do List Assistant',
-    note: 'An OCR and local-LLM pipeline that turns documents into actionable tasks.',
-    tag: 'Hackathon',
   },
 ];
 
@@ -120,28 +90,26 @@ export default function Journey() {
             <Reveal>
               <p className="info-label achievements-label">Certificates &amp; achievements</p>
             </Reveal>
-            <div className="achievement-grid">
-              {achievements.map((item, index) => {
-                const Icon = item.icon;
-                return (
-                  <Reveal
-                    className="achievement-card"
-                    key={item.title}
-                    delay={0.06 + index * 0.07}
-                  >
-                    <div className="achievement-head">
-                      <span className="achievement-icon">
-                        <Icon size={20} />
-                      </span>
-                      <span className="achievement-tag mono">{item.tag}</span>
-                    </div>
-                    <h3>{item.title}</h3>
-                    <p className="achievement-detail">{item.detail}</p>
-                    <p className="achievement-note">{item.note}</p>
-                  </Reveal>
-                );
-              })}
-            </div>
+            <Reveal className="drive-card" delay={0.08}>
+              <span className="drive-icon">
+                <FolderOpen size={24} />
+              </span>
+              <h3>Every certificate in one folder.</h3>
+              <p className="drive-note">
+                Courses, job simulations and hackathon certificates are saved on Google Drive.
+              </p>
+              <Magnetic>
+                <a
+                  href={profile.certificates}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn btn-primary"
+                >
+                  View certificates
+                  <ArrowUpRight size={17} />
+                </a>
+              </Magnetic>
+            </Reveal>
           </div>
         </div>
       </div>
