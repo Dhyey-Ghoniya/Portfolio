@@ -23,8 +23,8 @@ export default function About() {
             <p className="about-lead">{profile.bio}</p>
             <p>
               I have built a MERN pizza ordering platform during my internship at Oasis Infobyte,
-              an AI document-to-task pipeline for the TCS Hackathon and TrimTech, a salon
-              automation system. Each project taught me something new about shipping real software.
+              Ace the Interview AI, an AI mock interview platform, and TripPilot AI, an AI travel
+              copilot. Each project taught me something new about shipping real software.
             </p>
             <p>
               When I am not in class or pushing commits, you will find me organizing AIML events at
@@ -45,15 +45,15 @@ export default function About() {
                   <Compass size={18} />
                 </span>
               </div>
-              <h3>TrimTech</h3>
+              <h3>TripPilot AI</h3>
               <p>
-                A full-stack salon automation platform with role-based dashboards, real-time slot
-                booking, billing and inventory tracking.
+                An AI travel copilot that turns one prompt into a full trip plan with map routes,
+                weather, budgets and group sharing.
               </p>
               <div className="info-tags">
-                <span>React.js</span>
+                <span>React</span>
                 <span>Node.js</span>
-                <span>Socket.io</span>
+                <span>MongoDB</span>
               </div>
             </Reveal>
 

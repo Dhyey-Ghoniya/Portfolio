@@ -1,0 +1,91 @@
+/* Mockup accents for Ace the Interview AI */
+.pv-mark--violet {
+  background: var(--violet);
+  color: #0d0a16;
+}
+
+.pv-pill--violet {
+  border: 1px solid rgba(182, 156, 255, 0.25);
+  background: rgba(182, 156, 255, 0.14);
+  color: var(--violet);
+}
+
+.pv-interview .pv-stat--accent {
+  border-color: rgba(182, 156, 255, 0.28);
+  background: rgba(182, 156, 255, 0.09);
+}
+
+.pv-interview .pv-stat--accent em {
+  color: var(--violet);
+}
+
+.pv-score-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 9px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.022);
+}
+
+.pv-score-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pv-score-row span {
+  width: 66px;
+  font-size: 0.48rem;
+  color: #cfdad3;
+}
+
+.pv-score-row i {
+  flex: 1;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.pv-score-row b {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--violet);
+}
+
+.pv > .pv-float-badge--violet {
+  border-color: rgba(182, 156, 255, 0.3);
+  color: var(--violet);
+}
+
+/* Mockup accents for TripPilot AI */
+.pv-mark--amber {
+  background: var(--amber);
+  color: #1a1203;
+}
+
+.pv-avatar--amber {
+  background: rgba(255, 209, 102, 0.14);
+  color: var(--amber);
+}
+
+.pv > .pv-float-badge--amber {
+  border-color: rgba(255, 209, 102, 0.3);
+  color: var(--amber);
+}
+
+.pv-travel .pv-dash-main {
+  gap: 8px;
+}
+
+.pv-travel .pv-student-name {
+  flex: 1;
+}
+
+.pv-travel-meta {
+  margin-left: auto;
+  color: var(--amber);
+}
