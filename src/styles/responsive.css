@@ -1,0 +1,601 @@
+@media (pointer: fine) {
+  .cursor-layer {
+    display: block;
+  }
+}
+
+@media (max-width: 1080px) {
+  .hero-inner {
+    gap: 40px;
+  }
+
+  .hero-chip--one,
+  .hero-chip--three {
+    display: none;
+  }
+
+  .float-card--status {
+    right: 0;
+  }
+
+  .float-card--loc {
+    left: 0;
+  }
+
+  .journey-grid {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 980px) {
+  .hero {
+    min-height: auto;
+    padding: 138px 0 84px;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 64px;
+  }
+
+  .hero-copy {
+    max-width: 780px;
+  }
+
+  .hero-title {
+    font-size: clamp(3.4rem, 10vw, 6.3rem);
+  }
+
+  .hero-intro {
+    max-width: 620px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 560px;
+    min-height: 440px;
+    margin: 0 auto;
+  }
+
+  .hero-scroll {
+    display: none;
+  }
+
+  .hero-chip--one,
+  .hero-chip--three {
+    display: grid;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-copy {
+    max-width: 740px;
+  }
+
+  .academics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .coursework-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .journey-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .contact-badge-wrap {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 880px) {
+  .nav-links {
+    display: none;
+  }
+
+  .menu-btn {
+    display: grid;
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .section {
+    padding: 88px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 40px;
+  }
+
+  .section-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(2.15rem, 9vw, 3.4rem);
+  }
+
+  .section-lead {
+    max-width: 520px;
+    font-size: 0.94rem;
+  }
+
+  .hero {
+    padding: 122px 0 70px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.45rem, 12.4vw, 4.8rem);
+  }
+
+  .hero-line-last {
+    gap: 0.16em;
+  }
+
+  .hero-amp {
+    font-size: 0.72em;
+  }
+
+  .hero-outline {
+    -webkit-text-stroke-width: 1.1px;
+  }
+
+  .hero-intro {
+    font-size: 0.96rem;
+  }
+
+  .hero-actions {
+    gap: 10px;
+    margin-bottom: 36px;
+  }
+
+  .btn {
+    padding: 13px 18px;
+    font-size: 0.85rem;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 20px;
+  }
+
+  .hero-stat {
+    padding-right: 12px;
+  }
+
+  .hero-stat + .hero-stat {
+    padding-left: 18px;
+  }
+
+  .hero-stat:nth-child(3) {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+  }
+
+  .code-window {
+    width: min(100%, 420px);
+  }
+
+  .code-body {
+    padding: 16px 12px 14px 0;
+  }
+
+  .code-content {
+    font-size: 0.67rem;
+  }
+
+  .code-gutter {
+    padding: 0 10px 0 12px;
+    font-size: 0.63rem;
+  }
+
+  .window-title {
+    font-size: 0.58rem;
+  }
+
+  .window-live {
+    font-size: 0.53rem;
+  }
+
+  .terminal-bar {
+    gap: 6px;
+    padding: 9px 12px;
+    font-size: 0.56rem;
+  }
+
+  .terminal-ok {
+    font-size: 0.5rem;
+  }
+
+  .float-card {
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 13px;
+  }
+
+  .float-card strong {
+    font-size: 0.7rem;
+  }
+
+  .float-label {
+    font-size: 0.48rem;
+  }
+
+  .float-icon {
+    width: 27px;
+    height: 27px;
+    border-radius: 8px;
+  }
+
+  .float-card--status {
+    top: 1%;
+    right: 0;
+  }
+
+  .float-card--loc {
+    bottom: 0;
+    left: 0;
+  }
+
+  .hero-chip {
+    display: none;
+  }
+
+  .about-bento {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card--lime,
+  .info-card--terminal {
+    grid-column: span 1;
+  }
+
+  .info-card {
+    min-height: auto;
+  }
+
+  .about-quote {
+    padding: 16px;
+  }
+
+  .academic-panel {
+    padding: 20px;
+  }
+
+  .academic-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .gpa-ring-wrap {
+    width: 124px;
+    height: 124px;
+  }
+
+  .gpa-ring-center strong {
+    font-size: 1.8rem;
+  }
+
+  .coursework-card {
+    padding: 20px;
+  }
+
+  .edu-item,
+  .timeline-item {
+    grid-template-columns: 18px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .edu-dot,
+  .timeline-dot {
+    width: 9px;
+    height: 9px;
+    margin-top: 22px;
+  }
+
+  .edu-card,
+  .timeline-card {
+    padding: 18px 16px;
+  }
+
+  .edu-title-row h3 {
+    font-size: 1.02rem;
+  }
+
+  .project-filter-row {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .project-filters {
+    border-radius: 20px;
+  }
+
+  .project-count {
+    display: none;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-visual {
+    aspect-ratio: 16 / 11;
+  }
+
+  .project-body {
+    padding: 20px 18px 22px;
+  }
+
+  .modal-backdrop {
+    align-items: flex-end;
+    padding: 12px;
+  }
+
+  .project-modal {
+    grid-template-columns: 1fr;
+    max-height: calc(100svh - 24px);
+    border-radius: 24px;
+  }
+
+  .modal-visual {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .modal-close {
+    top: 10px;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .modal-content {
+    gap: 14px;
+    padding: 24px 20px;
+  }
+
+  .modal-metrics {
+    gap: 7px;
+  }
+
+  .modal-metrics div {
+    padding: 11px 9px;
+  }
+
+  .modal-metrics strong {
+    font-size: 1.1rem;
+  }
+
+  .modal-metrics span {
+    font-size: 0.5rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .skill-card-inner {
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .achievement-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .achievement-card {
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .contact-card {
+    gap: 30px;
+    padding: 26px 20px;
+    border-radius: 28px;
+  }
+
+  .contact-copy h2 {
+    font-size: clamp(2.3rem, 11vw, 3.4rem);
+  }
+
+  .contact-lead {
+    font-size: 0.94rem;
+  }
+
+  .contact-actions {
+    align-items: flex-start;
+  }
+
+  .contact-badge-wrap {
+    justify-self: start;
+    width: 140px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding-top: 22px;
+  }
+
+  .loader {
+    padding: 24px 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .availability {
+    gap: 8px;
+    padding: 7px 12px;
+    font-size: 0.6rem;
+  }
+
+  .availability-sep,
+  .availability-degree {
+    display: none;
+  }
+
+  .nav {
+    padding: 8px 8px 8px 12px;
+  }
+
+  .nav-cta {
+    padding: 9px 12px;
+    font-size: 0.78rem;
+  }
+
+  .filter-btn {
+    gap: 5px;
+    padding: 8px 10px;
+    font-size: 0.74rem;
+  }
+
+  .project-filters {
+    padding: 4px;
+    gap: 3px;
+  }
+
+  .project-filters .filter-count {
+    min-width: 18px;
+    padding: 2px 5px;
+    font-size: 0.56rem;
+  }
+
+  .project-hover {
+    font-size: 0.6rem;
+    padding: 14px;
+  }
+
+  .pv {
+    padding: 16px;
+  }
+
+  .pv-notes .pv-summary-card p {
+    font-size: 0.58rem;
+  }
+
+  .pv-chat-bubble {
+    max-width: 132px;
+  }
+
+  .pv > .pv-float-badge {
+    right: 10px;
+    bottom: 9px;
+  }
+}
+
+@media (max-width: 400px) {
+  .logo-text {
+    display: none;
+  }
+
+  .nav {
+    gap: 8px;
+  }
+
+  .hero-line-last {
+    gap: 0.13em;
+  }
+
+  .modal-content .project-topline {
+    padding-right: 0;
+  }
+
+  .contact-actions .btn-ghost {
+    font-size: 0.64rem;
+  }
+
+  .pv {
+    padding: 12px;
+  }
+
+  .pv-phone {
+    min-width: 152px;
+    padding: 10px;
+  }
+
+  .pv > .pv-chat-bubble {
+    top: 10%;
+    right: 2%;
+    padding: 6px 8px;
+  }
+
+  .pv > .pv-price-tag {
+    right: 4%;
+    bottom: 10%;
+    font-size: 0.6rem;
+  }
+
+  .pv-browser-bar {
+    padding: 7px 8px;
+  }
+
+  .pv-notes-main,
+  .pv-dash-main {
+    padding: 9px;
+  }
+
+  .pv-tracker-body,
+  .pv-attend-body {
+    gap: 7px;
+    padding: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .marquee {
+    overflow-x: auto;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  .pv-scan-line {
+    display: none;
+  }
+}
