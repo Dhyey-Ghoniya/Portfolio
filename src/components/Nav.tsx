@@ -87,7 +87,7 @@ export default function Nav() {
         <a href="#home" className="logo" onClick={closeMenu} aria-label={`${profile.name} — home`}>
           <span className="logo-mark">{profile.initials.slice(0, 1)}</span>
           <span className="logo-text">
-            aarav<span>.dev</span>
+            dhyey<span>.dev</span>
           </span>
         </a>
 

@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import { BrainCircuit, Code2, LayoutTemplate, Server, Sparkles, Wrench } from 'lucide-react';
+import { BrainCircuit, Code2, Database, LayoutTemplate, Sparkles, Wrench } from 'lucide-react';
 import { Reveal, SectionHeading } from './ui';
 
 const skillGroups = [
@@ -8,42 +8,42 @@ const skillGroups = [
     subtitle: 'The syntax I think in',
     icon: Code2,
     color: '#d7ff3f',
-    items: ['TypeScript', 'JavaScript', 'Python', 'C++', 'Java', 'SQL'],
+    items: ['Java', 'JavaScript', 'Python', 'SQL'],
   },
   {
-    title: 'Frontend',
-    subtitle: 'Interfaces with a pulse',
+    title: 'Frontend & backend',
+    subtitle: 'Interfaces and APIs that stay simple',
     icon: LayoutTemplate,
     color: '#7dd3fc',
-    items: ['React', 'Next.js', 'Tailwind CSS', 'Framer Motion', 'Redux Toolkit', 'Vite'],
+    items: ['React.js', 'HTML', 'CSS', 'Tailwind CSS', 'Node.js', 'Express.js', 'REST APIs'],
   },
   {
-    title: 'Backend & data',
-    subtitle: 'APIs that stay simple',
-    icon: Server,
+    title: 'Databases',
+    subtitle: 'Where the data lives',
+    icon: Database,
     color: '#ffb38a',
-    items: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'Prisma', 'Redis'],
+    items: ['MongoDB', 'MySQL'],
   },
   {
-    title: 'AI / ML',
-    subtitle: 'Models that solve things',
+    title: 'AI & data',
+    subtitle: 'Turning raw input into results',
     icon: BrainCircuit,
     color: '#b69cff',
-    items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'OpenCV', 'Pandas', 'LangChain'],
+    items: ['Machine Learning', 'Data Analysis', 'OCR', 'Tesseract', 'Ollama'],
   },
   {
-    title: 'Tools & workflow',
+    title: 'Tools',
     subtitle: 'From idea to deployed',
     icon: Wrench,
     color: '#ffd166',
-    items: ['Git', 'GitHub', 'Docker', 'Linux', 'Figma', 'Postman'],
+    items: ['Git', 'GitHub', 'Docker', 'Postman', 'VS Code', 'Vercel'],
   },
   {
-    title: 'Currently exploring',
-    subtitle: 'The next rabbit holes',
+    title: 'Core CS',
+    subtitle: 'Fundamentals that carry over',
     icon: Sparkles,
     color: '#86efac',
-    items: ['System design', 'RAG pipelines', 'WebGL', 'LLM agents', 'Rust'],
+    items: ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Computer Networks'],
   },
 ];
 

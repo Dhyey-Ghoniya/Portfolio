@@ -50,8 +50,8 @@ export default function Contact() {
                 <span className="text-lime">Let&apos;s make it real.</span>
               </h2>
               <p className="contact-lead">
-                I&apos;m open to SDE internships, freelance builds and collaborative side projects.
-                Tell me what you are working on — I usually reply within a day.
+                I&apos;m open to SDE internships and collaborative builds. Tell me what you are
+                working on — I usually reply within a day.
               </p>
 
               <div className="contact-actions">
@@ -81,8 +81,8 @@ export default function Contact() {
                   <a
                     key={social.label}
                     href={social.href}
-                    target="_blank"
-                    rel="noreferrer"
+                    target={social.href.startsWith('http') ? '_blank' : undefined}
+                    rel={social.href.startsWith('http') ? 'noreferrer' : undefined}
                     className="social-link"
                   >
                     {social.label}

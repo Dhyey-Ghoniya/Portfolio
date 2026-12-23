@@ -234,16 +234,22 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <div className="modal-actions">
-                  <a href={selected.links.repo} target="_blank" rel="noreferrer" className="btn btn-primary">
-                    <Code2 size={17} />
-                    View source
-                  </a>
-                  <a href={selected.links.live} target="_blank" rel="noreferrer" className="btn btn-ghost">
-                    Live demo
-                    <ExternalLink size={16} />
-                  </a>
-                </div>
+                {selected.links.repo || selected.links.live ? (
+                  <div className="modal-actions">
+                    {selected.links.repo ? (
+                      <a href={selected.links.repo} target="_blank" rel="noreferrer" className="btn btn-primary">
+                        <Code2 size={17} />
+                        View on GitHub
+                      </a>
+                    ) : null}
+                    {selected.links.live ? (
+                      <a href={selected.links.live} target="_blank" rel="noreferrer" className="btn btn-ghost">
+                        Live demo
+                        <ExternalLink size={16} />
+                      </a>
+                    ) : null}
+                  </div>
+                ) : null}
               </div>
             </motion.div>
           </motion.div>

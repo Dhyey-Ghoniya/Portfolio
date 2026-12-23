@@ -70,9 +70,9 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 0.48, ease: EASE }}
           >
-            Hi, I&apos;m <strong>{profile.shortName}</strong> — a B.Tech CSE student turning messy
-            ideas into polished web products and intelligent systems. I like clean interfaces,
-            hard problems and shipping things that work.
+            Hi, I&apos;m <strong>{profile.shortName}</strong> — a B.Tech CSE student who builds
+            full-stack web and AI-powered applications from real-world requirements. I like clean
+            interfaces, hard problems and shipping things that work.
           </motion.p>
 
           <motion.div
@@ -161,12 +161,12 @@ export default function Hero() {
               </div>
               <pre className="code-content">
                 <code>
-                  <span className="c-key">const</span> <span className="c-var">aarav</span>{' '}
+                  <span className="c-key">const</span> <span className="c-var">dhyey</span>{' '}
                   <span className="c-punc">=</span> <span className="c-punc">{'{'}</span>
                   {'\n'}
                   {'  '}
                   <span className="c-prop">name</span>
-                  <span className="c-punc">:</span> <span className="c-str">&apos;Aarav Mehta&apos;</span>
+                  <span className="c-punc">:</span> <span className="c-str">&apos;Dhyey Ghoniya&apos;</span>
                   <span className="c-punc">,</span>
                   {'\n'}
                   {'  '}
@@ -219,7 +219,7 @@ export default function Hero() {
             </span>
             <div>
               <span className="float-label">Currently building</span>
-              <strong>NeuroNotes 2.0</strong>
+              <strong>TrimTech</strong>
             </div>
           </motion.div>
 

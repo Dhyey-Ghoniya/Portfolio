@@ -674,3 +674,17 @@
   border-color: rgba(134, 239, 172, 0.3);
   color: var(--mint);
 }
+
+/* TrimTech salon dashboard */
+.pv-salon .pv-student-name {
+  flex: 1;
+}
+
+.pv-salon .pv-salon-status {
+  margin-left: auto;
+  color: var(--sky);
+}
+
+.pv-salon .pv-dash-main {
+  gap: 8px;
+}

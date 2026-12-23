@@ -22,15 +22,13 @@ export default function About() {
           <Reveal className="about-copy">
             <p className="about-lead">{profile.bio}</p>
             <p>
-              My sweet spot is where design meets engineering: interfaces that feel obvious, APIs
-              that stay simple and AI features that solve a real problem instead of chasing a
-              trend. I have built everything from campus tools to computer vision demos, and each
-              project taught me something new about shipping.
+              I have built a MERN pizza ordering platform during my internship at Oasis Infobyte,
+              an AI document-to-task pipeline for the TCS Hackathon and TrimTech, a salon
+              automation system. Each project taught me something new about shipping real software.
             </p>
             <p>
-              When I am not in class or pushing commits, you will find me solving DSA problems,
-              redesigning apps that already work fine, or explaining recursion to a friend for the
-              third time.
+              When I am not in class or pushing commits, you will find me organizing AIML events at
+              CHARUSAT, volunteering with NSS, or picking up a new tool for the next build.
             </p>
 
             <blockquote className="about-quote">
@@ -42,20 +40,20 @@ export default function About() {
           <div className="about-bento">
             <Reveal className="info-card info-card--lime" delay={0.05}>
               <div className="info-card-head">
-                <span className="info-label">Currently</span>
+                <span className="info-label">Featured build</span>
                 <span className="info-icon">
                   <Compass size={18} />
                 </span>
               </div>
-              <h3>Building NeuroNotes 2.0</h3>
+              <h3>TrimTech</h3>
               <p>
-                An AI study copilot that turns passive reading into active recall, with better
-                summaries and smarter revision queues.
+                A full-stack salon automation platform with role-based dashboards, real-time slot
+                booking, billing and inventory tracking.
               </p>
               <div className="info-tags">
-                <span>Next.js</span>
-                <span>RAG</span>
-                <span>Postgres</span>
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Socket.io</span>
               </div>
             </Reveal>
 
@@ -66,8 +64,8 @@ export default function About() {
                   <BookOpen size={18} />
                 </span>
               </div>
-              <h3>Systems &amp; scale</h3>
-              <p>System design, distributed systems and cleaner backend patterns.</p>
+              <h3>AI &amp; data</h3>
+              <p>Machine learning, OCR pipelines, local LLMs with Ollama and data analysis.</p>
             </Reveal>
 
             <Reveal className="info-card" delay={0.15}>
@@ -77,8 +75,8 @@ export default function About() {
                   <Palette size={18} />
                 </span>
               </div>
-              <h3>Design &amp; football</h3>
-              <p>Sketching interfaces, lo-fi playlists and Sunday five-a-side.</p>
+              <h3>Events &amp; community</h3>
+              <p>AIML event organizing, NSS volunteering and time with friends.</p>
             </Reveal>
 
             <Reveal className="info-card info-card--terminal" delay={0.2}>

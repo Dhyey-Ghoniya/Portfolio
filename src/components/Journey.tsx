@@ -1,72 +1,67 @@
-import { Briefcase, Code2, Medal, Target, Trophy } from 'lucide-react';
+import { Award, Briefcase, Code2, HeartHandshake, Medal, Trophy } from 'lucide-react';
 import { Reveal, SectionHeading } from './ui';
 
 const experience = [
   {
-    period: 'Aug 2025 — Present',
-    role: 'Technical Lead',
-    org: 'Coding Club · University Chapter',
+    period: 'Internship',
+    role: 'Full-Stack Web Development Intern',
+    org: 'Oasis Infobyte',
     points: [
-      'Lead a team of 8 builders and run weekly DSA sprints for juniors.',
-      'Mentor 120+ students through their first hackathons and open-source PRs.',
-      'Designed and shipped the club portal used for event registrations.',
+      'Built an end-to-end MERN-stack pizza ordering and delivery platform with real-time visual pizza customization and dynamic order tracking.',
+      'Developed Node.js / Express.js REST APIs with MongoDB, JWT authentication and role-based access control.',
+      'Added administrative inventory control, Razorpay payment verification and automated low-stock email alerts with Nodemailer.',
     ],
-    tags: ['Leadership', 'DSA', 'Mentoring'],
-    current: true,
-  },
-  {
-    period: 'May 2025 — Jul 2025',
-    role: 'Web Development Intern',
-    org: 'Nexora Labs · Remote',
-    points: [
-      'Built reusable React components for an internal analytics dashboard.',
-      'Reduced dashboard load time by 38% with code splitting and smarter caching.',
-      'Wrote component docs and paired with designers on a new design system.',
-    ],
-    tags: ['React', 'TypeScript', 'Performance'],
+    tags: ['MERN', 'REST APIs', 'JWT', 'Razorpay'],
     current: false,
   },
   {
-    period: 'Jan 2025 — Present',
-    role: 'Open Source Contributor',
-    org: 'Student developer tools · Remote',
+    period: 'CHARUSAT',
+    role: 'Event Organizer',
+    org: 'Cognizance · AIML Department',
     points: [
-      'Contributed bug fixes and documentation to open-source learning tools.',
-      'Reviewed pull requests and helped first-time contributors get started.',
+      'Successfully organized and managed an event at Cognizance by the AIML Department, CHARUSAT.',
     ],
-    tags: ['Open Source', 'Git', 'Community'],
+    tags: ['Event management', 'Leadership'],
+    current: false,
+  },
+  {
+    period: 'CHARUSAT',
+    role: 'Active Member',
+    org: 'NSS · CHARUSAT',
+    points: ['Active member of the National Service Scheme at CHARUSAT.'],
+    tags: ['Community', 'Volunteering'],
     current: true,
   },
 ];
 
 const achievements = [
   {
-    icon: Trophy,
-    title: 'Smart India Hackathon',
-    detail: 'National finalist · 2025',
-    note: 'Built an accessibility-first study app with a team of six.',
-    tag: 'Hackathon',
+    icon: Award,
+    title: 'Algorithm Design: Mastering Computational Problem Solving',
+    detail: 'Certificate · Coursera',
+    note: 'Coursework on designing algorithms and solving computational problems.',
+    tag: 'Certificate',
   },
   {
     icon: Medal,
-    title: 'NPTEL Programming in Java',
-    detail: 'Top 2% certificate · 2024',
-    note: 'Scored 96% in the final certification exam.',
-    tag: 'Academics',
+    title: 'Data Analysis with Python',
+    detail: 'Certificate · Coursera',
+    note: 'Python-based data analysis and data handling.',
+    tag: 'Certificate',
   },
   {
-    icon: Target,
-    title: '500+ DSA problems',
-    detail: 'LeetCode & Codeforces',
-    note: 'Consistent practice across arrays, graphs, DP and greedy patterns.',
-    tag: 'Problem solving',
+    icon: Briefcase,
+    title: 'Technology Job Simulation',
+    detail: 'Certificate · Deloitte, via Forage',
+    note: 'Practical job simulation of technology consulting work.',
+    tag: 'Certificate',
   },
   {
-    icon: Code2,
-    title: 'Best UI/UX at college hackathons',
-    detail: '2× winner · 2024—2025',
-    note: 'Recognised for clean interfaces and thoughtful prototype flows.',
-    tag: 'Design',
+    icon: Trophy,
+    title: 'TCS Hackathon',
+    detail: 'Built the Smart To-Do List Assistant',
+    note: 'An OCR and local-LLM pipeline that turns documents into actionable tasks.',
+    tag: 'Hackathon',
   },
 ];
 
@@ -84,7 +79,7 @@ export default function Journey() {
               <span className="text-lime">Shipped by trying.</span>
             </>
           }
-          lead="Internships, community work and a few late nights that turned classroom ideas into things people use."
+          lead="An internship, hackathon builds and campus work that turned classroom ideas into things people use."
         />
 
         <div className="journey-grid">
@@ -101,7 +96,7 @@ export default function Journey() {
                   </div>
                   <h3>{item.role}</h3>
                   <p className="timeline-org">
-                    <Briefcase size={15} />
+                    {index === 0 ? <Briefcase size={15} /> : <HeartHandshake size={15} />}
                     {item.org}
                   </p>
                   <ul className="timeline-list">
@@ -123,7 +118,7 @@ export default function Journey() {
 
           <div className="achievements">
             <Reveal>
-              <p className="info-label achievements-label">Achievements</p>
+              <p className="info-label achievements-label">Certificates &amp; achievements</p>
             </Reveal>
             <div className="achievement-grid">
               {achievements.map((item, index) => {
