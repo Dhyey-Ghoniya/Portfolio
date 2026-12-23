@@ -410,14 +410,8 @@
     padding: 20px;
   }
 
-  .achievement-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-
-  .achievement-card {
-    min-height: 0;
-    padding: 18px;
+  .drive-card {
+    padding: 22px 20px;
   }
 
   .contact-card {
