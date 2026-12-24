@@ -6,6 +6,13 @@ const competencies = [
   { label: 'Structure', value: 84 },
 ];
 
+const pizzaLayers = [
+  { tag: 'B', plan: 'Thin crust base', meta: 'selected' },
+  { tag: 'S', plan: 'Peri peri sauce', meta: 'spicy' },
+  { tag: 'C', plan: 'Mozzarella cheese', meta: 'extra' },
+  { tag: 'T', plan: 'Capsicum, corn, olives', meta: '5 toppings' },
+];
+
 const tripDays = [
   { tag: 'D1', plan: 'Palolem beach → sunset point', meta: '2 stops · 14 km' },
   { tag: 'D2', plan: 'Fort Aguada → river cruise', meta: '3 stops · 22 km' },
@@ -73,6 +80,67 @@ export default function ProjectVisual({ project }: { project: Project }) {
         <div className="pv-float-badge pv-float-badge--violet">
           ✦ Voice analysis · Resume intelligence
         </div>
+      </div>
+    );
+  }
+
+  if (project.visual === 'pizza') {
+    return (
+      <div className="pv pv-pizza" aria-hidden="true">
+        <div className="pv-browser">
+          <div className="pv-browser-bar">
+            <span className="window-dots">
+              <span />
+              <span />
+              <span />
+            </span>
+            <span className="pv-url">pizzacraft-tau.vercel.app/build-pizza</span>
+          </div>
+          <div className="pv-dash-body">
+            <aside className="pv-side">
+              <span className="pv-mark pv-mark--coral">PC</span>
+              <span className="pv-side-item pv-side-item--active">▦</span>
+              <span className="pv-side-item">◉</span>
+              <span className="pv-side-item">▤</span>
+            </aside>
+            <div className="pv-dash-main">
+              <div className="pv-dash-head">
+                <div>
+                  <span className="pv-kicker">Custom pizza builder</span>
+                  <strong>Farmhouse · Medium</strong>
+                </div>
+                <span className="pv-pill pv-pill--coral">₹389</span>
+              </div>
+              <div className="pv-stat-row">
+                <div className="pv-stat">
+                  <span>Size</span>
+                  <strong>12"</strong>
+                  <em>medium</em>
+                </div>
+                <div className="pv-stat">
+                  <span>Crust</span>
+                  <strong>Thin</strong>
+                  <em>base</em>
+                </div>
+                <div className="pv-stat pv-stat--accent">
+                  <span>Toppings</span>
+                  <strong>5</strong>
+                  <em>stacked</em>
+                </div>
+              </div>
+              <div className="pv-student-list">
+                {pizzaLayers.map((layer) => (
+                  <div className="pv-student" key={layer.tag}>
+                    <span className="pv-avatar pv-avatar--coral">{layer.tag}</span>
+                    <span className="pv-student-name">{layer.plan}</span>
+                    <span className="pv-mini pv-pizza-meta">{layer.meta}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="pv-float-badge pv-float-badge--coral">✦ Live preview · Razorpay checkout</div>
       </div>
     );
   }

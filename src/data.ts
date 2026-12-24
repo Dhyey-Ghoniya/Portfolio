@@ -1,6 +1,6 @@
 export type ProjectCategory = 'AI / ML' | 'Web' | 'Full Stack';
 
-export type ProjectVisualType = 'interview' | 'travel';
+export type ProjectVisualType = 'interview' | 'travel' | 'pizza';
 
 export interface Project {
   id: string;
@@ -47,7 +47,7 @@ export const profile = {
 
 export const heroStats = [
   { value: 7.61, suffix: '', label: 'CGPA / 10', decimals: 2 },
-  { value: 2, suffix: '', label: 'Featured projects', decimals: 0 },
+  { value: 3, suffix: '', label: 'Featured projects', decimals: 0 },
   { value: 1, suffix: '', label: 'Internship', decimals: 0 },
   { value: 25, suffix: '', label: 'Certificates', decimals: 0 },
 ];
@@ -118,6 +118,39 @@ export const projects: Project[] = [
       { value: '7-day', label: 'weather forecast' },
     ],
     links: { repo: 'https://github.com/Dhyey-Ghoniya/TripPilot-AI' },
+  },
+  {
+    id: 'pizzacraft',
+    number: '03',
+    title: 'PizzaCraft',
+    tagline: 'Build your pizza, pay and track it live.',
+    category: 'Full Stack',
+    year: '2026',
+    accent: '#ffb38a',
+    visual: 'pizza',
+    summary:
+      'A full-stack pizza delivery app built during my Oasis Infobyte internship. Users build a custom pizza with a live photo preview, pay in test mode and track each order stage.',
+    problem:
+      'Pizza orders often lose detail between the kitchen and the customer. Custom choices like crust, sauce and toppings are hard to show clearly, and stock runs out without warning.',
+    approach:
+      'Built as a MERN stack app: React 19 and Vite on the client, Express and MongoDB on the server. The builder stacks transparent image layers for crust, sauce, cheese and toppings in real time. Razorpay test mode handles checkout, JWT and bcrypt secure the accounts, and Nodemailer sends verify and low-stock emails. An admin panel tracks orders and inventory and deducts stock on each paid order.',
+    highlights: [
+      'Live custom pizza builder with photo-realistic layers',
+      'Secure sign-up with email verification and JWT sessions',
+      'Razorpay test checkout with signature checks',
+      'Order tracking from placed to delivered',
+      'Admin dashboard with low-stock alerts and auto stock deduction',
+    ],
+    stack: ['React 19', 'Vite', 'Node.js', 'Express', 'MongoDB', 'Razorpay', 'JWT', 'Nodemailer'],
+    metrics: [
+      { value: '4', label: 'pizza layers' },
+      { value: '5', label: 'order stages' },
+      { value: '20', label: 'low-stock alert' },
+    ],
+    links: {
+      repo: 'https://github.com/Dhyey-Ghoniya/OIBSIP_Web_Development_Designing_1',
+      live: 'https://pizzacraft-tau.vercel.app',
+    },
   },
 ];
 
