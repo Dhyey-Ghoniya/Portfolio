@@ -129,6 +129,50 @@
   color: var(--coral);
 }
 
+/* Mockup accents for Human Following Robot */
+.pv-mark--mint {
+  background: var(--mint);
+  color: #05130b;
+}
+
+.pv-pill--mint {
+  border: 1px solid rgba(134, 239, 172, 0.28);
+  background: rgba(134, 239, 172, 0.14);
+  color: var(--mint);
+}
+
+.pv-avatar--mint {
+  background: rgba(134, 239, 172, 0.16);
+  color: var(--mint);
+}
+
+.pv-robot .pv-stat--accent {
+  border-color: rgba(134, 239, 172, 0.28);
+  background: rgba(134, 239, 172, 0.09);
+}
+
+.pv-robot .pv-stat--accent em {
+  color: var(--mint);
+}
+
+.pv > .pv-float-badge--mint {
+  border-color: rgba(134, 239, 172, 0.3);
+  color: var(--mint);
+}
+
+.pv-robot .pv-dash-main {
+  gap: 8px;
+}
+
+.pv-robot .pv-student-name {
+  flex: 1;
+}
+
+.pv-robot-meta {
+  margin-left: auto;
+  color: var(--mint);
+}
+
 /* Make the odd last project card span the full row */
 .projects-grid .project-card:last-child:nth-child(odd) {
   grid-column: 1 / -1;
