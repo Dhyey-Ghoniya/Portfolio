@@ -1,6 +1,7 @@
 export type ProjectCategory = 'AI / ML' | 'Web' | 'Full Stack' | 'IoT';
 
 export type ProjectVisualType = 'interview' | 'travel' | 'pizza' | 'robot';
+
 export interface Project {
   id: string;
   number: string;
