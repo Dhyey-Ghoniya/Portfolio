@@ -1,7 +1,6 @@
-export type ProjectCategory = 'AI / ML' | 'Web' | 'Full Stack';
+export type ProjectCategory = 'AI / ML' | 'Web' | 'Full Stack' | 'IoT';
 
-export type ProjectVisualType = 'interview' | 'travel' | 'pizza';
-
+export type ProjectVisualType = 'interview' | 'travel' | 'pizza' | 'robot';
 export interface Project {
   id: string;
   number: string;
@@ -47,12 +46,12 @@ export const profile = {
 
 export const heroStats = [
   { value: 7.61, suffix: '', label: 'CGPA / 10', decimals: 2 },
-  { value: 3, suffix: '', label: 'Featured projects', decimals: 0 },
+  { value: 4, suffix: '', label: 'Featured projects', decimals: 0 },
   { value: 1, suffix: '', label: 'Internship', decimals: 0 },
   { value: 25, suffix: '', label: 'Certificates', decimals: 0 },
 ];
 
-export const projectFilters = ['All', 'AI / ML', 'Full Stack'] as const;
+export const projectFilters = ['All', 'AI / ML', 'Full Stack', 'IoT'] as const;
 export type ProjectFilter = (typeof projectFilters)[number];
 
 export const projects: Project[] = [
@@ -152,6 +151,36 @@ export const projects: Project[] = [
       live: 'https://pizzacraft-tau.vercel.app',
     },
   },
+  {
+    id: 'human-following-robot',
+    number: '04',
+    title: 'Human Following Robot',
+    tagline: 'A small robot that finds you and keeps its distance.',
+    category: 'IoT',
+    year: '2024',
+    accent: '#86efac',
+    visual: 'robot',
+    summary:
+      'An Arduino robot that follows a person and holds a safe gap. It reads distance with an ultrasonic sensor, tracks the person with two IR sensors and drives two motors with PWM speed control.',
+    problem:
+      'Carrying things by hand is slow, and a simple robot can crash into the person it follows. The robot must move forward, stop, back off and turn on its own without a remote.',
+    approach:
+      'Built on an Arduino with an HC-SR04 ultrasonic sensor, two IR sensors and an L298N motor driver for two DC motors. The loop measures distance and keeps a 10 to 30 cm band: it drives forward inside the band, backs off below 10 cm and stops when the path is clear. The IR sensors trigger a pivot turn toward the person, and PWM sets separate speeds for the left and right motors.',
+    highlights: [
+      'Follows a person and holds a 10 to 30 cm gap',
+      'Backs off when the person gets closer than 10 cm',
+      'IR sensors steer the robot left or right',
+      'PWM motor control for smooth speed changes',
+      'Runs fully on board, with no remote or phone',
+    ],
+    stack: ['Arduino', 'C++', 'HC-SR04', 'IR Sensors', 'L298N', 'DC Motors'],
+    metrics: [
+      { value: '10–30', label: 'cm follow band' },
+      { value: '2', label: 'IR sensors' },
+      { value: '75', label: 'PWM speed cap' },
+    ],
+    links: { repo: 'https://github.com/Dhyey-Ghoniya/human-following-robot' },
+  },
 ];
 
 export const navigation = [
@@ -170,5 +199,6 @@ export const marqueeItems = [
   'Problem solving',
   'REST APIs',
   'OCR & local LLMs',
+  'IoT & embedded systems',
   'Shipping real projects',
 ];
