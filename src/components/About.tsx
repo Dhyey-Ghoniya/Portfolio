@@ -23,8 +23,9 @@ export default function About() {
             <p className="about-lead">{profile.bio}</p>
             <p>
               I have built a MERN pizza ordering platform during my internship at Oasis Infobyte,
-              Ace the Interview AI, an AI mock interview platform, and TripPilot AI, an AI travel
-              copilot. Each project taught me something new about shipping real software.
+              Ace the Interview AI, an AI mock interview platform, TripPilot AI, an AI travel
+              copilot, and a human following robot built with Arduino. Each project taught me
+              something new about shipping real software.
             </p>
             <p>
               When I am not in class or pushing commits, you will find me organizing AIML events at

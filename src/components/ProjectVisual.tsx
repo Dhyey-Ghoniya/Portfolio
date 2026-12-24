@@ -13,6 +13,12 @@ const pizzaLayers = [
   { tag: 'T', plan: 'Capsicum, corn, olives', meta: '5 toppings' },
 ];
 
+const robotSensors = [
+  { tag: 'U', plan: 'Ultrasonic sensor', meta: '24 cm' },
+  { tag: 'L', plan: 'IR sensor left', meta: 'clear' },
+  { tag: 'R', plan: 'IR sensor right', meta: 'clear' },
+];
+
 const tripDays = [
   { tag: 'D1', plan: 'Palolem beach → sunset point', meta: '2 stops · 14 km' },
   { tag: 'D2', plan: 'Fort Aguada → river cruise', meta: '3 stops · 22 km' },
@@ -80,6 +86,67 @@ export default function ProjectVisual({ project }: { project: Project }) {
         <div className="pv-float-badge pv-float-badge--violet">
           ✦ Voice analysis · Resume intelligence
         </div>
+      </div>
+    );
+  }
+
+  if (project.visual === 'robot') {
+    return (
+      <div className="pv pv-robot" aria-hidden="true">
+        <div className="pv-browser">
+          <div className="pv-browser-bar">
+            <span className="window-dots">
+              <span />
+              <span />
+              <span />
+            </span>
+            <span className="pv-url">arduino · serial monitor</span>
+          </div>
+          <div className="pv-dash-body">
+            <aside className="pv-side">
+              <span className="pv-mark pv-mark--mint">HF</span>
+              <span className="pv-side-item pv-side-item--active">▦</span>
+              <span className="pv-side-item">◉</span>
+              <span className="pv-side-item">▤</span>
+            </aside>
+            <div className="pv-dash-main">
+              <div className="pv-dash-head">
+                <div>
+                  <span className="pv-kicker">Human following robot</span>
+                  <strong>Target in range</strong>
+                </div>
+                <span className="pv-pill pv-pill--mint">FOLLOW</span>
+              </div>
+              <div className="pv-stat-row">
+                <div className="pv-stat">
+                  <span>Distance</span>
+                  <strong>24 cm</strong>
+                  <em>in band</em>
+                </div>
+                <div className="pv-stat">
+                  <span>Motors</span>
+                  <strong>75%</strong>
+                  <em>PWM</em>
+                </div>
+                <div className="pv-stat pv-stat--accent">
+                  <span>Heading</span>
+                  <strong>Straight</strong>
+                  <em>both IR clear</em>
+                </div>
+              </div>
+              <div className="pv-student-list">
+                {robotSensors.map((sensor) => (
+                  <div className="pv-student" key={sensor.tag}>
+                    <span className="pv-avatar pv-avatar--mint">{sensor.tag}</span>
+                    <span className="pv-student-name">{sensor.plan}</span>
+                    <span className="pv-mini pv-robot-meta">{sensor.meta}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="pv-float-badge pv-float-badge--mint">✦ Arduino · HC-SR04 · IR sensors</div>
       </div>
     );
   }
