@@ -8,7 +8,7 @@ const skillGroups = [
     subtitle: 'The syntax I think in',
     icon: Code2,
     color: '#d7ff3f',
-    items: ['Java', 'JavaScript', 'Python', 'SQL'],
+    items: ['Java', 'JavaScript', 'Python', 'SQL', 'C++'],
   },
   {
     title: 'Frontend & backend',
