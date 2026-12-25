@@ -36,7 +36,7 @@ const skillGroups = [
     subtitle: 'From idea to deployed',
     icon: Wrench,
     color: '#ffd166',
-    items: ['Git', 'GitHub', 'Docker', 'Postman', 'VS Code', 'Vercel', 'Arduino'],
+    items: ['Git', 'GitHub', 'Docker', 'Postman', 'VS Code', 'Vercel', 'Render', 'Arduino'],
   },
   {
     title: 'Core CS',
