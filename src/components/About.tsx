@@ -65,8 +65,8 @@ export default function About() {
                   <BookOpen size={18} />
                 </span>
               </div>
-              <h3>AI &amp; data</h3>
-              <p>Building OCR pipelines, running local LLMs with Ollama and using machine learning on real data.</p>
+              <h3>Cloud &amp; deploy</h3>
+              <p>Shipping full-stack apps with Vercel, Render and Docker, from first build to live URL.</p>
             </Reveal>
 
             <Reveal className="info-card" delay={0.15}>
