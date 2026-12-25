@@ -173,6 +173,50 @@
   color: var(--mint);
 }
 
+/* Mockup accents for TrimTech */
+.pv-mark--sky {
+  background: var(--sky);
+  color: #04141c;
+}
+
+.pv-pill--sky {
+  border: 1px solid rgba(125, 211, 252, 0.28);
+  background: rgba(125, 211, 252, 0.14);
+  color: var(--sky);
+}
+
+.pv-avatar--sky {
+  background: rgba(125, 211, 252, 0.16);
+  color: var(--sky);
+}
+
+.pv-salon .pv-stat--accent {
+  border-color: rgba(125, 211, 252, 0.28);
+  background: rgba(125, 211, 252, 0.09);
+}
+
+.pv-salon .pv-stat--accent em {
+  color: var(--sky);
+}
+
+.pv > .pv-float-badge--sky {
+  border-color: rgba(125, 211, 252, 0.3);
+  color: var(--sky);
+}
+
+.pv-salon .pv-dash-main {
+  gap: 8px;
+}
+
+.pv-salon .pv-student-name {
+  flex: 1;
+}
+
+.pv-salon-meta {
+  margin-left: auto;
+  color: var(--sky);
+}
+
 /* Make the odd last project card span the full row */
 .projects-grid .project-card:last-child:nth-child(odd) {
   grid-column: 1 / -1;
@@ -190,6 +234,14 @@
 
 .projects-grid .project-card:last-child:nth-child(odd) .project-body {
   justify-content: center;
+}
+
+/* Sky accent mockup needs one line of meta; keep the badge on one line */
+.pv-salon .pv-url {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 @media (max-width: 980px) {
