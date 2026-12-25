@@ -66,7 +66,7 @@ export default function About() {
                 </span>
               </div>
               <h3>AI &amp; data</h3>
-              <p>Machine learning, OCR pipelines, local LLMs with Ollama and data analysis.</p>
+              <p>Building OCR pipelines, running local LLMs with Ollama and using machine learning on real data.</p>
             </Reveal>
 
             <Reveal className="info-card" delay={0.15}>
