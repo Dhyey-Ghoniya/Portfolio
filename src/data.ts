@@ -1,6 +1,6 @@
 export type ProjectCategory = 'AI / ML' | 'Web' | 'Full Stack' | 'IoT';
 
-export type ProjectVisualType = 'interview' | 'travel' | 'pizza' | 'robot';
+export type ProjectVisualType = 'interview' | 'travel' | 'pizza' | 'robot' | 'salon';
 
 export interface Project {
   id: string;
@@ -47,7 +47,7 @@ export const profile = {
 
 export const heroStats = [
   { value: 7.61, suffix: '', label: 'CGPA / 10', decimals: 2 },
-  { value: 4, suffix: '', label: 'Featured projects', decimals: 0 },
+  { value: 5, suffix: '', label: 'Featured projects', decimals: 0 },
   { value: 1, suffix: '', label: 'Internship', decimals: 0 },
   { value: 25, suffix: '', label: 'Certificates', decimals: 0 },
 ];
@@ -181,6 +181,40 @@ export const projects: Project[] = [
       { value: '75', label: 'PWM speed cap' },
     ],
     links: { repo: 'https://github.com/Dhyey-Ghoniya/human-following-robot' },
+  },
+  {
+    id: 'trimtech',
+    number: '05',
+    title: 'TrimTech',
+    tagline: 'One dashboard for bookings, staff, stock and billing.',
+    category: 'Full Stack',
+    year: '2026',
+    accent: '#7dd3fc',
+    visual: 'salon',
+    summary:
+      'A salon management system for Indian salons. It handles appointments, staff schedules, inventory, GST-ready billing and reports, with separate dashboards for clients, employees and owners.',
+    problem:
+      'Salons track bookings, staff and stock in notebooks or spreadsheets. Double bookings, low stock and unpaid bills slip through, and owners cannot see daily revenue or top services.',
+    approach:
+      'Built as a MERN stack app with React 18 on the client, Express and MongoDB on the server. JWT and bcrypt secure three roles: client, employee and owner, and each role lands on its own dashboard. Clients book from category to slot and pay with a GST invoice. Owners manage services, staff, stock and reports, and can export data as CSV. Socket.io pushes live updates, and simple rules suggest a slot, spot peak hours and answer common questions.',
+    highlights: [
+      'Role-based dashboards for clients, employees and owners',
+      'Booking flow: category, service, employee, date, slot and pay',
+      'Staff schedule, availability status and leave requests',
+      'Inventory with low-stock alerts and auto stock tracking',
+      'Daily revenue, top services and staff reports with CSV export',
+      'Rule-based FAQ chatbot and peak hour detection',
+    ],
+    stack: ['React 18', 'React Router', 'Node.js', 'Express', 'MongoDB', 'Mongoose', 'JWT', 'Socket.io'],
+    metrics: [
+      { value: '3', label: 'role dashboards' },
+      { value: '5', label: 'booking steps' },
+      { value: 'GST', label: 'ready invoices' },
+    ],
+    links: {
+      repo: 'https://github.com/TheNameIsVishvesh/TrimTech-Salon-Automation-System',
+      live: 'https://trim-tech-salon-automation-system.vercel.app',
+    },
   },
 ];
 
