@@ -66,7 +66,7 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#b69cff',
     visual: 'interview',
-    image: 'https://image.thum.io/get/width/1200/crop/750/noanimate/https://ace-the-interview-ai.vercel.app',
+    image: '/projects/ace.webp',
     summary:
       'An AI mock interview and career readiness platform. It runs voice-based mock interviews, scores answers, parses resumes and tracks progress on a dashboard.',
     problem:
@@ -100,7 +100,7 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#ffd166',
     visual: 'travel',
-    image: 'https://raw.githubusercontent.com/Dhyey-Ghoniya/TripPilot-AI/main/client/public/images/stitch/hero_udaipur_palace.jpg',
+    image: '/projects/trippilot.webp',
     summary:
       'An AI travel copilot built around a central Trip object. It plans trips, routes days on a map, checks the weather, tracks budgets and shares the plan with friends.',
     problem:
@@ -131,7 +131,7 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#ffb38a',
     visual: 'pizza',
-    image: 'https://image.thum.io/get/width/1200/crop/750/wait/10/noanimate/https://pizzacraft-tau.vercel.app/login',
+    image: '/projects/pizzacraft.webp',
     summary:
       'A full-stack pizza delivery app built during my Oasis Infobyte internship. Users build a custom pizza with a live photo preview, pay in test mode and track each order stage.',
     problem:
@@ -165,7 +165,7 @@ export const projects: Project[] = [
     year: '2024',
     accent: '#86efac',
     visual: 'robot',
-    image: 'https://raw.githubusercontent.com/Dhyey-Ghoniya/human-following-robot/main/diagram.jpg',
+    image: '/projects/robot.webp',
     summary:
       'An Arduino robot that follows a person and holds a safe gap. It reads distance with an ultrasonic sensor, tracks the person with two IR sensors and drives two motors with PWM speed control.',
     problem:
@@ -196,7 +196,7 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#7dd3fc',
     visual: 'salon',
-    image: 'https://image.thum.io/get/width/1200/crop/750/noanimate/https://trim-tech-salon-automation-system.vercel.app',
+    image: '/projects/trimtech.webp',
     summary:
       'A salon management system for Indian salons. It handles appointments, staff schedules, inventory, GST-ready billing and reports, with separate dashboards for clients, employees and owners.',
     problem:
