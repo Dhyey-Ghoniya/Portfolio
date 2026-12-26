@@ -28,8 +28,8 @@ export default function About() {
               Arduino. Each project taught me something new about shipping real software.
             </p>
             <p>
-              When I am not in class or pushing commits, you will find me at a CHARUSAT AIML event,
-              helping with an NSS drive now and then, or picking up a new tool for the next build.
+              Outside class, I spend most of my time building projects and learning new tools. When
+              I can, I also join campus activities like the AIML event at CHARUSAT and NSS drives.
             </p>
 
             <blockquote className="about-quote">
@@ -77,7 +77,7 @@ export default function About() {
                 </span>
               </div>
               <h3>Events &amp; community</h3>
-              <p>AIML events at CHARUSAT, NSS drives now and then, and time with friends.</p>
+              <p>Side projects, new tools and the odd campus event.</p>
             </Reveal>
 
             <Reveal className="info-card info-card--terminal" delay={0.2}>
