@@ -43,7 +43,7 @@ export const profile = {
   bio: "I'm a third-year B.Tech Computer Science student at CSPIT, CHARUSAT University. I build full-stack web and AI-powered applications from real-world requirements, and I care about clean interfaces, solid fundamentals and software that people actually use.",
   socials: [
     { label: 'GitHub', href: 'https://github.com/Dhyey-Ghoniya' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/dhyey-ghoniya' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/dhyey-ghoniya-82438a310' },
     { label: 'Email', href: 'mailto:dhyeyghoniya28@gmail.com' },
   ],
 };
@@ -57,6 +57,7 @@ export const heroStats = [
 
 export const projectFilters = ['All', 'AI / ML', 'Full Stack', 'IoT'] as const;
 export type ProjectFilter = (typeof projectFilters)[number];
+
 
 export const projects: Project[] = [
   {
