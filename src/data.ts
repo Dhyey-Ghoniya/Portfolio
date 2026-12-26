@@ -11,7 +11,9 @@ export interface Project {
   year: string;
   accent: string;
   visual: ProjectVisualType;
-  image: string;
+  image?: string;
+  logo?: string;
+  logoBg?: string;
   summary: string;
   problem: string;
   approach: string;
@@ -66,7 +68,8 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#b69cff',
     visual: 'interview',
-    image: '/projects/ace.webp',
+    logo: '/projects/logos/ace.webp',
+    logoBg: '#000000',
     summary:
       'An AI mock interview and career readiness platform. It runs voice-based mock interviews, scores answers, parses resumes and tracks progress on a dashboard.',
     problem:
@@ -100,7 +103,8 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#ffd166',
     visual: 'travel',
-    image: '/projects/trippilot.webp',
+    logo: '/projects/logos/trippilot.webp',
+    logoBg: '#f6f9f8',
     summary:
       'An AI travel copilot built around a central Trip object. It plans trips, routes days on a map, checks the weather, tracks budgets and shares the plan with friends.',
     problem:
@@ -131,7 +135,8 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#ffb38a',
     visual: 'pizza',
-    image: '/projects/pizzacraft.webp',
+    logo: '/projects/logos/pizzacraft.webp',
+    logoBg: '#0e0c17',
     summary:
       'A full-stack pizza delivery app built during my Oasis Infobyte internship. Users build a custom pizza with a live photo preview, pay in test mode and track each order stage.',
     problem:
@@ -196,7 +201,8 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#7dd3fc',
     visual: 'salon',
-    image: '/projects/trimtech.webp',
+    logo: '/projects/logos/trimtech.webp',
+    logoBg: '#ffffff',
     summary:
       'A salon management system for Indian salons. It handles appointments, staff schedules, inventory, GST-ready billing and reports, with separate dashboards for clients, employees and owners.',
     problem:

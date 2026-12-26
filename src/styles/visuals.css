@@ -23,6 +23,28 @@
   transition: transform 0.6s var(--ease-out);
 }
 
+.pv-logo {
+  padding: 26px;
+}
+
+.pv-logo-plate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 400px);
+  padding: 26px 28px;
+  border-radius: 18px;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    0 0 0 1px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+.pv-logo-plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .pv-photo {
   padding: 0;
   background: #0a0f0d;

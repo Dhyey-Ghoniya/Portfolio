@@ -32,6 +32,16 @@ const tripDays = [
 ];
 
 export default function ProjectVisual({ project }: { project: Project }) {
+  if (project.logo) {
+    return (
+      <div className="pv pv-logo" aria-hidden="true">
+        <span className="pv-logo-plate" style={{ background: project.logoBg }}>
+          <img src={project.logo} alt="" loading="lazy" decoding="async" />
+        </span>
+      </div>
+    );
+  }
+
   if (project.image) {
     return (
       <div className="pv pv-photo" aria-hidden="true">
