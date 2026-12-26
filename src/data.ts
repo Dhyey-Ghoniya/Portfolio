@@ -164,13 +164,14 @@ export const projects: Project[] = [
   {
     id: 'human-following-robot',
     number: '04',
-    title: 'Human Following Robot',
-    tagline: 'A small robot that finds you and keeps its distance.',
+    title: 'FollowBot',
+    tagline: 'A small human-following robot that finds you and keeps its distance.',
     category: 'IoT',
     year: '2024',
     accent: '#86efac',
     visual: 'robot',
-    image: '/projects/robot.webp',
+    logo: '/projects/logos/followbot.webp',
+    logoBg: '#0b1310',
     summary:
       'An Arduino robot that follows a person and holds a safe gap. It reads distance with an ultrasonic sensor, tracks the person with two IR sensors and drives two motors with PWM speed control.',
     problem:
