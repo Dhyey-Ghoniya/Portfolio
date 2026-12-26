@@ -217,6 +217,19 @@
   color: var(--sky);
 }
 
+/* Center the lone card in the last row when the count is odd */
+.projects-grid .project-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 12px);
+}
+
+@media (max-width: 760px) {
+  .projects-grid .project-card:last-child:nth-child(odd) {
+    width: 100%;
+  }
+}
+
 /* Sky accent mockup needs one line of meta; keep the badge on one line */
 .pv-salon .pv-url {
   max-width: 100%;
