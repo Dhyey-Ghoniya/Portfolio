@@ -7,7 +7,6 @@ const education = [
     period: 'Expected 2028',
     degree: 'B.Tech in Computer Science & Engineering',
     school: 'CSPIT, CHARUSAT University',
-    score: 'CGPA 7.61 / 10',
     note: 'Core computer science with hands-on work in full-stack web development, AI and data.',
     current: true,
   },
@@ -67,7 +66,6 @@ export default function Academics() {
                     </div>
                   </div>
                   <p className="edu-note">{item.note}</p>
-                  <span className="edu-score">{item.score}</span>
                 </div>
               </Reveal>
             ))}
