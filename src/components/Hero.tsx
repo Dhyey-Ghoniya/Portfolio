@@ -90,7 +90,7 @@ export default function Hero() {
             <Magnetic>
               <a
                 href={profile.resume}
-                download="Dhyey_Ghoniya_Resume.pdf"
+                download="Dhyey_24CS024_Resume.pdf"
                 className="btn btn-ghost"
               >
                 Download resume

@@ -23,7 +23,7 @@ export interface Project {
 
 /*
  * Portfolio content for Dhyey Ghoniya.
- * All details come from the resume (Dhyey_Resume.pdf).
+ * All details come from the resume (Dhyey_24CS024_Resume.pdf).
  */
 export const profile = {
   name: 'Dhyey Ghoniya',
@@ -34,7 +34,7 @@ export const profile = {
   location: 'Gujarat, India',
   timezone: 'IST · UTC+5:30',
   email: 'dhyeyghoniya28@gmail.com',
-  resume: '/Dhyey_Resume.pdf',
+  resume: '/Dhyey_24CS024_Resume.pdf',
   certificates: 'https://drive.google.com/drive/folders/188Wir6ajQ98GWM5ZIfJx6aJ9QuqKq9b1?usp=sharing',
   availability: 'Open to SDE internships · 2028',
   tagline: 'I build software that thinks, moves and matters.',
