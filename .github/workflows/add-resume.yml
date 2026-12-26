@@ -1,0 +1,38 @@
+name: Add resume PDF
+
+on:
+  push:
+    paths:
+      - .github/workflows/add-resume.yml
+
+permissions:
+  contents: write
+
+jobs:
+  add-resume:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download resume PDF
+        run: |
+          curl -fsSL --retry 5 --retry-delay 3 -o public/Dhyey_24CS024_Resume.pdf "https://filebin.net/resume24cs024/Dhyey_24CS024_Resume.pdf"
+          echo "e66cd0015b441f261d00bf9e52f3c5545202fa647ac49baafca24a575eb11846  public/Dhyey_24CS024_Resume.pdf" | sha256sum -c -
+
+      - name: Update site links
+        run: |
+          sed -i "s#resume: '/Dhyey_Resume.pdf'#resume: '/Dhyey_24CS024_Resume.pdf'#" src/data.ts
+          sed -i "s#(Dhyey_Resume.pdf)#(Dhyey_24CS024_Resume.pdf)#" src/data.ts
+          sed -i 's#download="Dhyey_Ghoniya_Resume.pdf"#download="Dhyey_24CS024_Resume.pdf"#g' src/components/Hero.tsx src/components/Contact.tsx
+          sed -i '/"prebuild": "node scripts\/make-resume.mjs",/d' package.json
+          sed -i '/Dhyey_Resume\.pdf/d' .gitignore
+          rm -f scripts/make-resume.mjs scripts/resume.txt
+          rmdir scripts 2>/dev/null || true
+
+      - name: Commit changes
+        run: |
+          git config user.name "Dhyey Ghoniya"
+          git config user.email "dhyeyghoniya28@gmail.com"
+          git add -A
+          git commit -m "Use updated resume Dhyey_24CS024_Resume.pdf on site"
+          git push
