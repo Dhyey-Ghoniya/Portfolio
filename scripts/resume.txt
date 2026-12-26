@@ -1,0 +1,33 @@
+NAME|DHYEY GHONIYA
+CONTACT|dhyeyghoniya28@gmail.com   |   +91 9104398536   |   linkedin.com/in/dhyey-ghoniya   |   github.com/Dhyey-Ghoniya
+SECTION|CAREER OBJECTIVE
+PARA|Computer Science Engineering student who has built full-stack web and AI-powered applications from real-world requirements. A collaborative problem-solver, I aim to contribute to meaningful software products while growing into a well-rounded engineer.
+SECTION|INTERNSHIPS
+ROLE|Full-Stack Web Development Intern | Oasis Infobyte
+BULLET|Built an end-to-end MERN-stack pizza ordering and delivery web platform featuring real-time visual pizza customization, dynamic order tracking, and administrative inventory control.
+BULLET|Developed Node.js/Express.js REST APIs with MongoDB, JWT authentication and role-based access control, integrating Razorpay payment verification and automated low-stock email alerts via Nodemailer.
+SECTION|PROJECTS
+ROLE|Ace the Interview AI | AI-Powered Interview Preparation Platform
+BULLET|Developed an AI-powered career preparation platform using React.js, Node.js, Express.js, MongoDB, Supabase and Gemini API featuring AI mock interviews, personalized answer evaluation with 91% evaluation accuracy, performance tracking and ATS-friendly resume building.
+BULLET|Implemented JWT-based authentication, Career Vault for managing professional information, job-description-based interview preparation, AI-powered resume customization, and document generation to enhance interview performance and career readiness.
+ROLE|TrimTech | Full-Stack Salon Automation System
+BULLET|Built a full-stack salon management platform using React.js, Node.js, Express, and MongoDB featuring role-based dashboards (Client, Employee, Owner) for streamlined appointment scheduling, billing, and inventory tracking.
+BULLET|Implemented secure JWT authentication, real-time slot management via Socket.io and demand analytics to automate daily operations and improve booking efficiency.
+SECTION|EDUCATION
+ROLE|B.Tech in Computer Science & Engineering | CSPIT, CHARUSAT University
+NOTE|CGPA: 7.61   |   Expected 2028
+SECTION|TECHNICAL SKILLS
+SKILL|Languages:|Java, JavaScript, Python, SQL
+SKILL|Frontend & Backend:|React.js, HTML, CSS, Tailwind CSS, Node.js, Express.js, REST APIs
+SKILL|Database & AI / Data:|MongoDB, MySQL, Machine Learning, Data Analysis, OCR, Tesseract, Ollama
+SKILL|Tools:|Git, GitHub, Docker, Postman, VS Code, Vercel
+SKILL|Core CS:|Data Structures & Algorithms, OOP, DBMS, Computer Networks
+SECTION|CERTIFICATES
+BULLET|Algorithm Design: Mastering Computational Problem Solving, issued by Coursera
+BULLET|Data Analysis with Python, issued by Coursera
+BULLET|Technology Job Simulation by Forage, issued by Deloitte
+SECTION|EXTRA AND CO-CURRICULAR ACTIVITIES
+BULLET|Successfully organized and managed an event of Cognizance by the AIML Department in CHARUSAT.
+BULLET|Active Member - NSS, CHARUSAT
+SECTION|LANGUAGES KNOWN
+PLAIN|English   |   Hindi   |   Gujarati
